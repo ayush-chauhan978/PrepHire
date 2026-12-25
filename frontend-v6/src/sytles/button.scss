@@ -1,0 +1,21 @@
+button{
+    border:none;
+    outline:none;
+    margin-top: 15px;
+    margin-left: 50px;
+    
+    padding-inline: 1rem;
+    padding-block: 0.75rem;
+    cursor:pointer;
+    
+    transition: all 0.1s ease-in-out;
+
+    &.primary-button{
+        background-color: rgba(238, 8, 96, 0.584);
+        color :wheat;
+
+    }
+    &:active{
+        transform: scale(1.1);
+    }
+}

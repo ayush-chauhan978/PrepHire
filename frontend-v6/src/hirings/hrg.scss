@@ -1,0 +1,55 @@
+.opening{
+    display:flex;
+    flex-wrap: wrap;
+
+
+    .card{
+    background-color: rgb(231, 240, 237);
+    width:20% ;
+    min-width:250px;
+    height:50%;
+    padding-top:10px;
+    margin:20px;
+    color:black;
+    border-radius: 20px;
+    }
+    .top{
+        width: 95%;
+        height:20%;
+        margin: 5px;
+        
+        display:flex;
+        justify-content: space-around;
+        background-color: antiquewhite;
+        #job{
+            margin:15px;
+        }
+    }
+    .top img{
+    width:60px;
+    height:60px;
+    border-radius: 50%;
+    object-fit: contain;
+    }
+    .center{
+    padding:10px;
+    height:50%;
+    span{
+        font-size: small;
+    }
+    #job{
+            display:flex;
+            justify-content: space-between;
+        }   
+
+    }
+
+    .bottom{
+    padding:10px;
+    display:flex;
+    #paid{
+        margin-top:10px;
+    }
+    justify-content: space-between;
+    }
+}

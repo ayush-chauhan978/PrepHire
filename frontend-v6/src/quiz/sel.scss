@@ -1,0 +1,42 @@
+.entire{
+    height:100%;
+    width:90%;
+    margin:20px;
+    display:flex;
+    justify-content: space-between;
+
+    .left{
+    padding:20px;
+    height:90%;
+    width:45%;
+    min-height:600px;
+    border:5px;
+    border-style:solid;
+    border-radius: 20px;
+    border-color: rgb(1, 21, 21);
+    overflow:auto;
+    }
+    .left::-webkit-scrollbar{
+    display:none;
+    }
+    .col button{
+    width: 80%;
+    padding: 15px;
+    font-size: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border: 1px solid #ccc;
+    border-radius: 10px;
+
+    word-break: break-word;
+    }
+    .right{
+    width:40%;
+    }
+    #des{
+    margin:10px;
+    padding:15px;
+    }
+}

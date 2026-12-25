@@ -1,0 +1,8 @@
+#Dependencies
+node_modules/
+
+#environment_variables
+.env
+
+#Production build
+dist/

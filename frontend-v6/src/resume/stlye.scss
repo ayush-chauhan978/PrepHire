@@ -1,0 +1,63 @@
+.resume-container{
+    height: 100%;
+    width:90%;
+    padding:15px;
+    margin:15px;
+    border:5px solid #ddd;
+    margin-left:40px;
+}
+
+.resume-container h1{
+    padding:25px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(74, 5, 44);
+}
+.show{
+    height:80%;
+    display:flex;
+    gap:30px;
+}
+.resume-upload{
+    height:60%;
+    min-height: 300px;
+    width:30%;
+    min-width: 250px;;
+    margin-left: 40px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 30px;
+    padding-top: 40px;
+    border:3px solid #ddd;
+    transition: all 0.3s ease;
+
+    h2{
+        background-color: #0a0da3;
+    }
+}
+
+.resume-upload:hover{
+    border-color:#6366f1;
+    box-shadow: 0 5px 20px rgba(99, 102, 241, 0.3);
+    transform: translateY(-3px);
+}
+.resume-result{
+    height:90%;
+    width:50%;
+    min-width: 30px;
+    border:2px solid #ddd;
+    padding:10px;
+    overflow-y:auto;
+    overflow-wrap:anywhere;
+
+    h2{
+        background-color: rgb(109, 18, 184);
+        text-align: center;
+    }
+}
+.resume-result::-webkit-scrollbar{
+    display:none;
+}
+

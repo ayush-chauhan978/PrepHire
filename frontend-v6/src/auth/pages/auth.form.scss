@@ -1,0 +1,25 @@
+@use "../../sytles/button.scss";
+
+.auth-page{
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+    justify-content:center;
+    align-items: center;
+
+    .input-grade{
+        display:flex;
+        flex-direction: column;
+        gap:0.5rem;
+    }
+
+    input{
+        outline:none;
+        padding-inline: 1rem;
+        padding-block: 0.75rem;
+        border-radius: 10px;
+    }
+}
+ 
+  
