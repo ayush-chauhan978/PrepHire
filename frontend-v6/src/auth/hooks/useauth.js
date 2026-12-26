@@ -43,9 +43,17 @@ export const useAuth=()=>{
 
     const handlelogout = async() => {
         setLoading(true)
-        await logout()
-        setUser(null);
-        setLoading(false)
+        try{
+            await logout()
+            setUser(null);
+        }
+        catch(err){
+            console.log(error.response?.data?.message || error.message)
+            throw error;
+        }
+        finally{
+            setLoading(false)
+        }
     }
 
     return {user,loading,handlelogin,handlelogout,handleregister}
