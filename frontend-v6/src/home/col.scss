@@ -4,12 +4,12 @@
 .main-container{
     min-height:100vh;
     width: 100%;
-    background-color: #fff;
+    background-color: #f3ecec;
 
     .top{
     min-height:80px;
     width:90%;
-    background-color: #FFFFFF;
+    background-color: #f4f1f1;
     color: black;
     .prep1{
         display:flex;
@@ -42,7 +42,7 @@
         border-radius: 10px;
 
         background-color: #190bd7;
-        color: white;
+        color: rgb(243, 234, 234);
 
         font-size: 16px;
         font-family: inherit;
@@ -71,7 +71,7 @@
     width:100%;
     display:flex;
     gap: 10px;
-    background-color: #f8f4f4;
+    background-color: #fff;
     color:#0f0202;
     }
     .left{
@@ -117,7 +117,7 @@
         display:flex;
         padding:5px;
         color: #05297f;
-        background-color: #fafafa;
+        background-color: #fff;
         border-radius: 40px;
         border:none;
     }
@@ -127,7 +127,7 @@
         background-color: #9669ea;
         border-radius:20px;
     }
-    background: #F3E8FF;
+    background: #f9f8f9;
     }
     .first, .second, .third{
   transition: all 0.2s ease-in-out;
@@ -152,7 +152,7 @@
         display:flex;
         padding:5px;
         color: #05297f;
-        background-color: #fafafa;
+        background-color: #efeaea;
         border-radius: 40px;
         border:none;
     }
@@ -178,7 +178,7 @@
         display:flex;
         padding:5px;
         color: #05297f;
-        background-color: #fafafa;
+        background-color: #f4f0f0;
         border-radius: 40px;
         border:none;
     }
@@ -188,7 +188,7 @@
         background-color: #047f46;
         border-radius:20px;
     }
-    background: #DCFCE7;
+    background: #ecf0ee;
     }
 
     .right{
