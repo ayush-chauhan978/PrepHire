@@ -1,3 +1,3 @@
 const app = require("./app");
 
-app.listen(3000,console.log("app is running"))
+app.listen(3000,"0.0.0.0",()=>{ console.log("app is running") })
