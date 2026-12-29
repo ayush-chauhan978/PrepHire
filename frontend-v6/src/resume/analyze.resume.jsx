@@ -1,5 +1,5 @@
 import React , {useState} from "react"
-import ResumeUpload from "./ResumeUpload"
+import ResumeUpload from "./Resumeupload"
 import ResumeResult from "./resumeresult"
 import { analyzeResumeAPI } from "./api.resume"
 import "./stlye.scss"
