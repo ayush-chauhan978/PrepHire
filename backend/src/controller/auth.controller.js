@@ -80,7 +80,11 @@ async function logincontroller(req, res) {
         process.env.JWT_KEY,
         { expiresIn: "1d" }
     )
-    res.cookie("token", token)
+    res.cookie("token", token,{
+        httpOnly:true,
+        secure:true,
+        sameSite:"none"
+    })
 
     return res.status(201).json({
         message: "User Logged Successfully",
