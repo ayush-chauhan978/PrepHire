@@ -6,8 +6,11 @@ export const analyzeResumeAPI=async(file)=>{
     formData.append("resume",file)
 
     const response = await axios.post(
-        "http://localhost:3000/api/auth/analyze",
-        formData
+        `${import.meta.env.VITE_API_URL}/api/auth/analyze`,
+        formData,
+        {
+            withCredentials:true
+        }
     )
 
     return response.data

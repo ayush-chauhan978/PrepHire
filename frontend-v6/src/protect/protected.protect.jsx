@@ -9,7 +9,7 @@ function ProtectedRoute(){
         const checkAuth=async()=>{
             try{
                 await axios.get(
-                    "http://localhost:3000/api/auth/get-me",
+                    `${import.meta.env.VITE_API_URL}/api/auth/get-me`,
                     {withCredentials:true}
                 )
                 setIsuser(true)
