@@ -6,3 +6,7 @@ node_modules/
 
 #Production build
 dist/
+
+# Docker image archives
+*.tar
+*.tar.gz
