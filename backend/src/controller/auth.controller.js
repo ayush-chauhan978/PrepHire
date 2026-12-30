@@ -129,17 +129,33 @@ async function getme(req,res){
     })
 }
 
-async function getdsa(req,res){
-    try{
+async function getdsa(req, res) {
+    try {
+        const category = req.params.category.toUpperCase();
+
+        const total = await Theorymodel.countDocuments();
+
+        const matching = await Theorymodel.countDocuments({
+            category: category
+        });
+
+        console.log("Database:", Theorymodel.db.name);
+        console.log("Collection:", Theorymodel.collection.name);
+        console.log("Total questions:", total);
+        console.log("Matching questions:", matching);
+
         const data = await Theorymodel.find({
-            category:req.params.category.toUpperCase()
-        })
-        res.json(data)
-    }
-    catch(err){
-        res.status(500).json({
-            message:err.message
-        })
+            category: category
+        });
+
+        return res.status(200).json(data);
+
+    } catch (err) {
+        console.error(err);
+
+        return res.status(500).json({
+            message: err.message
+        });
     }
 }
 
