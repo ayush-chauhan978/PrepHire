@@ -15,7 +15,7 @@ const sqlschema = new mongoose.Schema({
     correctanswer:String
 })
 
-const Theorymodel = mongoose.model("theory-ques",Theoryques)
+const Theorymodel = mongoose.model("theory-ques",Theoryques,"theory-ques")
 const Sqlmodel = mongoose.model("sqlschema",sqlschema)
 
 module.exports={
